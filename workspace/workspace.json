@@ -140,7 +140,7 @@
     {
       "id": "github-tool-library",
       "title": "GitHub Tool Library",
-      "description": "Categorized saved GitHub links, when to use each tool, and a safe setup checklist.",
+      "description": "Saved GitHub bookmarks by category, with a tool selection guide.",
       "type": "group",
       "category": "research",
       "created": "2026-12-28",
@@ -148,8 +148,12 @@
       "folder": "2026-12-28_github-tool-library",
       "steps": [
         {
-          "name": "Tool library",
+          "name": "All saved links",
           "path": "README.md"
+        },
+        {
+          "name": "Video and motion skills",
+          "path": "VIDEO-AND-MOTION-SKILLS.md"
         }
       ],
       "status": "active",

@@ -1,5 +1,12 @@
 # Mr. Mak Workspace
 
+## Siddhartha's saved GitHub tools
+
+**[Open GitHub Tool Library — all 17 saved links and visual guide](GITHUB-TOOL-LIBRARY.md)**
+
+[Detailed tool catalog](workspace/2026-12-28_github-tool-library/README.md) · [Video and motion skills](workspace/2026-12-28_github-tool-library/VIDEO-AND-MOTION-SKILLS.md)
+
+
 Your CLI agents, a visual Workspace, and access from your phone.
 
 Mr. Mak has **two connected desktop windows**:

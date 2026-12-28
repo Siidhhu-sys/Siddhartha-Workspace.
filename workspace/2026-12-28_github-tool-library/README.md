@@ -1,5 +1,7 @@
 # GitHub Tool Library
 
+[Quick access and visual guide](../../GITHUB-TOOL-LIBRARY.md)
+
 Last reviewed: 28 December 2026
 
 A practical index for choosing a tool by project and keeping useful repositories in one place. The links are bookmarks, not installed software.
