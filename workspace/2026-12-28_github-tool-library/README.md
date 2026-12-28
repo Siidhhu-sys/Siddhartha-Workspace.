@@ -8,6 +8,8 @@ A practical index for choosing a tool by project and keeping useful repositories
 
 [Open the original GitHub Stars list](https://github.com/Siidhhu-sys?tab=stars)
 
+**Video and motion:** [Open all seven requested video skills](VIDEO-AND-MOTION-SKILLS.md). Two are already listed above/below in this index; five are additional public references, for 17 unique repository links across both files.
+
 ## 1. Starred tools — all 7
 
 ### 3D modeling and AI asset generation
